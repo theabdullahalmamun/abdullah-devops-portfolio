@@ -1,4 +1,4 @@
-# Abdullah Al Mamun — DevOps Portfolio
+# Md Abdullah Al Mamun — DevOps Portfolio
 
 A bilingual, recruiter-focused DevOps portfolio with a protected content dashboard.
 
@@ -38,4 +38,4 @@ The hosted version uses platform-provided database, file-storage and authenticat
 
 ## Author
 
-[Abdullah Al Mamun](https://www.linkedin.com/in/abdu11ahalmamun)
+[Md Abdullah Al Mamun](https://www.linkedin.com/in/abdu11ahalmamun)
